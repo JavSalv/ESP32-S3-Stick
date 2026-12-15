@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  <img src="images/ESP32-S3 Stick-Cropped.png" alt="Board Render" style="width:30%; height:auto;">
+  <img src="images/ESP32-S3 Stick-Cropped.png" alt="Board Render" style="width:40%; height:auto;">
 </p>
 
 
