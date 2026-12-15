@@ -2,7 +2,11 @@
 
 > Breadboard-friendly ESP32-S3 module with onboard RTC, LiPo battery charger, and USB-C — designed for low-power and deep-sleep applications.
 
-![Board render](images/ESP32-S3%20Stick-Cropped.png)
+
+<p align="center">
+  <img src="images/ESP32-S3 Stick-Cropped.png" alt="Board Render" style="width:30%; height:auto;">
+</p>
+
 
 ---
 
